@@ -5,7 +5,7 @@
 using namespace std;
 
 int main() {
-    cout << "Hello World!" << endl;
+    cout << "Hello World! Calculator" << endl;
 
     cout << "Please enter an option: " << endl;
     cout << "1 - Add " << endl;

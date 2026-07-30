@@ -1,12 +1,14 @@
 #include <iostream>
+using namespace std;
 
-int sum, start, stop;
-
-cout << "Input values to input ranges from: "
-cin >> start >> stop;
-    for (int i = start, i <= stop, i++){
-        sum += start;
-        ++start
-        return sum;
+int main() {
+    int sum = 0, start, stop;
+    cout << "Input values to input ranges from: ";
+    cin >> start >> stop;
+    for (int i = start; i <= stop; i++) {
+        sum += i;
+        cout << "Adding " << i << " to sum, sum is now: " << sum << endl;
     }
-cout << sum << endl;
+    cout << "Final sum is: " << sum << endl;
+    return 0;
+}
